@@ -17,5 +17,3 @@ This project analyzes customer demographic data and visualizes customer characte
 - Occupation Analysis
 - Income Analysis
 - Data Visualization
-
-intern id -- en25cs3010967@medicaps.ac.in

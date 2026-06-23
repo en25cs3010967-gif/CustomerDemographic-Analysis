@@ -1,0 +1,11 @@
+Customer_ID,Age,Gender,Income,Occupation,City,Purchase_Amount
+1,22,Female,30000,Student,Indore,500
+2,35,Male,60000,Engineer,Bhopal,1200
+3,28,Female,45000,Teacher,Indore,800
+4,42,Male,85000,Manager,Ujjain,2000
+5,31,Female,50000,Doctor,Bhopal,1500
+6,25,Male,35000,Student,Indore,600
+7,39,Female,70000,Engineer,Ujjain,1800
+8,29,Male,55000,Teacher,Bhopal,1000
+9,45,Female,90000,Manager,Indore,2500
+10,33,Male,65000,Doctor,Ujjain,1600

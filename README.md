@@ -1,19 +1,2 @@
-# Customer Demographic Analysis
-
-## Overview
-This project analyzes customer demographic data and visualizes customer characteristics.
-
-## Technologies Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-
-## Features
-- Dataset Analysis
-- Age Distribution
-- Gender Distribution
-- Occupation Analysis
-- Income Analysis
-- Data Visualization
+# CustomerDemographic-Analysis
+A data analysis project that explores customer demographic data to identify trends in age, gender, occupation, income, and purchase behavior. Built using Python, Pandas, Matplotlib, and Seaborn with statistical analysis and visualizations.
